@@ -16,7 +16,7 @@ if len(sys.argv) < 2:
     badArguments()
 
 if sys.argv[1] == "--version":
-    sys.stdout.write("PHX-COLOR-STATES v1.0.0\n")
+    sys.stdout.write("PHX-COLOR-STATES v1.0.1\n")
     sys.exit(0)
 
 if sys.argv[1] == "--help":
@@ -31,7 +31,7 @@ Command structure:
 """)
     sys.exit(0)
 
-if len(sys.argv) < 3:
+if len(sys.argv) < 7:
     badArguments()
 
 class Color(Base): ...
