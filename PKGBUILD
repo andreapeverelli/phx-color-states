@@ -1,17 +1,21 @@
 pkgname=phx-color-states
-pkgver=1.0.1
+pkgver=2.0.0
 pkgrel=1
 pkgdesc="sRGB/Display P3/Rec 2020 color states palette based on Material You specifications in HCT space."
-arch=('any')
+arch=("x86_64" "aarch64")
 url="https://github.com/andreapeverelli/phx-color-states.git"
-license=('GPL-3.0')
+license=("GPL-3.0")
 
-depends=(
-	'python'
-	'python-pip'
+makedepends=(
+	"python"
+	"python-pip"
 )
 
+options=(!debug)
+
 build() {
+	mkdir -p ../bin
+	mkdir -p ../.venv/phx-color-states
 	python -m venv ../.venv/phx-color-states/
 	source ../.venv/phx-color-states/bin/activate
 	pip install coloraide nuitka

@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
+## [2.0.0] 2026-08-10
+
+### Added
+ - aarch64 support
+
+### Updated
+ - input multiple colors (stdin json)
+
 ## [1.0.1] 2026-08-08
 
 ### Updated
