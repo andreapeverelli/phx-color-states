@@ -2,7 +2,7 @@ pkgname=phx-color-states
 pkgver=2.0.0
 pkgrel=1
 pkgdesc="sRGB/Display P3/Rec 2020 color states palette based on Material You specifications in HCT space."
-arch=("x86_64" "aarch64")
+arch=("x86_64")
 url="https://github.com/andreapeverelli/phx-color-states.git"
 license=("GPL-3.0")
 
