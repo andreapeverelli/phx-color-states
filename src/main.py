@@ -22,6 +22,7 @@ Command structure:
 
 COLOR_PAIRS_JSON structure:
 [
+    {
         "key": "BACKGROUND_ROLE_NAME/FOREGROUND_ROLE_NAME/THEME/CONTRAST",
         "background": {
             "h" => BACKGROUND_HUE_FLOAT,
