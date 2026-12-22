@@ -55,6 +55,18 @@ for pair in pairs:
 
     for opacity in opacities:
         palette[pair["key"]].append({
+            "oklch":
+                Color.layer(
+                    [
+                        Color("hct", foreground).set("alpha", opacity),
+                        Color("hct", background)
+                    ],
+                    blend="normal",
+                    space="xyz-d65"
+                )
+                    .convert("oklch")
+                    .fit(method= "hct-chroma", jnd= 0.0)
+                    .to_dict()["coords"],
             "srgb":
                 Color.layer(
                     [
