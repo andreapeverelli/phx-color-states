@@ -65,7 +65,7 @@ for pair in pairs:
                     space="xyz-d65"
                 )
                     .convert("oklch")
-                    .fit(method= "hct-chroma", jnd= 0.0),
+                    .to_string(fit={"method": "hct-chroma", "jnd": 0.0}),
             "srgb":
                 Color.layer(
                     [
