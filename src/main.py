@@ -66,7 +66,6 @@ for pair in pairs:
                 )
                     .convert("oklch")
                     .fit(method= "hct-chroma", jnd= 0.0)
-                    .to_dict()["coords"],
             "srgb":
                 Color.layer(
                     [

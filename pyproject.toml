@@ -1,7 +1,7 @@
 [project]
 name = "phx-color-states"
-version = "2.1.0"
-description = "sRGB/Display P3/Rec 2020 color states palette based on Material You specifications in HCT space."
+version = "2.1.1"
+description = "OkLch/sRGB/Display P3/Rec 2020 color states palette based on Material You specifications in HCT space."
 readme = "README.md"
 license = "GPL-3.0"
 authors = [

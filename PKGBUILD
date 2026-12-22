@@ -1,5 +1,5 @@
 pkgname=phx-color-states
-pkgver=2.1.0
+pkgver=2.1.1
 pkgrel=1
 pkgdesc="sRGB/Display P3/Rec 2020 color states palette based on Material You specifications in HCT space."
 arch=("x86_64")
